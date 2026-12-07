@@ -1,0 +1,40 @@
+00:13:00 review disk: 69875 MB free, checkout budget 46
+00:13:00 budget pace: 4 calls/min, 53 min to reset, slots allowed 16
+00:13:04 pending: previous rejection reasons unavailable
+00:13:16 budget (GITHUB_TOKEN, limit 5000): core 4697, graphql 4998, queue 0, busy 0/46
+00:13:16 review disk: 69875 MB free, checkout budget 46
+00:13:16 budget pace: 5 calls/min, 53 min to reset, slots allowed 16
+00:13:30 budget (GITHUB_TOKEN, limit 5000): core 4693, graphql 4998, queue 0, busy 0/46
+00:13:30 review disk: 69875 MB free, checkout budget 46
+00:13:30 budget pace: 9 calls/min, 53 min to reset, slots allowed 16
+00:13:45 budget (GITHUB_TOKEN, limit 5000): core 4692, graphql 4998, queue 0, busy 0/46
+00:13:45 review disk: 69875 MB free, checkout budget 46
+00:13:45 budget pace: 7 calls/min, 52 min to reset, slots allowed 16
+00:14:00 budget (GITHUB_TOKEN, limit 5000): core 4691, graphql 4998, queue 0, busy 0/46
+00:14:00 review disk: 69875 MB free, checkout budget 46
+00:14:00 budget pace: 6 calls/min, 52 min to reset, slots allowed 16
+00:14:16 budget (GITHUB_TOKEN, limit 5000): core 4690, graphql 4998, queue 0, busy 0/46
+00:14:16 review disk: 69875 MB free, checkout budget 46
+00:14:16 budget pace: 5 calls/min, 52 min to reset, slots allowed 16
+00:14:30 budget (GITHUB_TOKEN, limit 5000): core 4688, graphql 4998, queue 0, busy 0/46
+00:14:30 review disk: 69875 MB free, checkout budget 46
+00:14:30 budget pace: 6 calls/min, 52 min to reset, slots allowed 16
+00:14:45 budget (GITHUB_TOKEN, limit 5000): core 4687, graphql 4998, queue 0, busy 0/46
+00:14:45 review disk: 69875 MB free, checkout budget 46
+00:14:45 budget pace: 5 calls/min, 51 min to reset, slots allowed 16
+00:15:01 budget (GITHUB_TOKEN, limit 5000): core 4686, graphql 4998, queue 0, busy 0/46
+00:15:01 review disk: 69875 MB free, checkout budget 46
+00:15:01 budget pace: 4 calls/min, 51 min to reset, slots allowed 16
+00:15:15 budget (GITHUB_TOKEN, limit 5000): core 4685, graphql 4998, queue 0, busy 0/46
+00:15:15 review disk: 69875 MB free, checkout budget 46
+00:15:15 budget pace: 4 calls/min, 51 min to reset, slots allowed 16
+00:15:30 budget (GITHUB_TOKEN, limit 5000): core 4683, graphql 4998, queue 0, busy 0/46
+00:15:30 review disk: 69875 MB free, checkout budget 46
+00:15:30 budget pace: 5 calls/min, 51 min to reset, slots allowed 16
+00:15:46 budget (GITHUB_TOKEN, limit 5000): core 4682, graphql 4998, queue 0, busy 0/46
+00:15:46 review disk: 69875 MB free, checkout budget 46
+00:15:46 budget pace: 4 calls/min, 50 min to reset, slots allowed 16
+00:16:01 budget (GITHUB_TOKEN, limit 5000): core 4681, graphql 4998, queue 0, busy 0/46
+00:16:01 review disk: 69875 MB free, checkout budget 46
+00:16:01 budget pace: 4 calls/min, 50 min to reset, slots allowed 16
+00:16:06 pending: previous rejection reasons unavailable
